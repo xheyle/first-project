@@ -5,11 +5,12 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>cheryl</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
    <section>
     <nav>
-        <img src="./assets/FES.svg" alt="">
+        <img src="./assets/FES.svg" class="logo" alt="">
         <ul>
             <li><a href="#about">About</a></li>
             <li><a href="#discord">Discord</a></li>
@@ -17,9 +18,9 @@
         </ul>
     </nav>
     <header>
-        <div>
+        <div class="row">
             <h1>Best place to learn Frontend</h1>
-            <p>Go from being an absolute beginner to pro with a simplified process</p>
+            <p class="subheader">Go from being an absolute beginner to pro with a simplified process</p>
             <button>Start now</button>
         </div>
         <figure>
@@ -31,21 +32,28 @@
 <main>
     <section id="about">
         <h2>About</h2>
-        <div>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nisl eget ultricies aliquam, nunc nisl aliquet nunc, quis aliquam nisl nunc eget nunc.</p>
-        </div>
-        <figure>
-            <img src="./assets/about.png" alt="">
+        <div class="row">
+        <div class="section__description">
+            <div class="section__description--wrapper">
+            <p class="section__description--para">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nisl eget ultricies aliquam, nunc nisl aliquet nunc, quis aliquam nisl nunc eget nunc.</p>
+            </div>
+        <figure class="about__img--wrapper">
+            <img src="./assets/about.jpg" alt="typing">
         </figure>
+        </div>
+        </div>
     </section>
     <section id="discord">
         <h2>Discord</h2>
-        <div>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nisl eget ultricies aliquam, nunc nisl aliquet nunc, quis aliquam nisl nunc eget nunc.</p>
+        <div class="row">
+        <div class="section__description">
+        <div class="section__description--wrapper">
+            <p class="section__description--para">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nisl eget ultricies aliquam, nunc nisl aliquet nunc, quis aliquam nisl nunc eget nunc.</p>
         </div>
-        <figure>
+        <figure class="about__img--wrapper">
             <img src="./assets/discord.png" alt="">
         </figure>
+        </div>
     </section>
     <section id="contact">
         <h2>Contact</h2>
@@ -54,17 +62,18 @@
             <input type="email" placeholder="jane@example.com">
             <label>Message</label>
             <textarea type="text" placeholder="Nice website, let's connect!"></textarea>
-            <button type="submit">Submit</button>
+            <button type="submit">Contact Us!</button>
         </form>
+        </div>
     </section>
 </main>
 <footer>
-    <img src="./assets/FES.svg" alt="">
-    <div>
-        <a href="#about">About</a>
-        <a href="#discord">Discord</a>
-        <a href="#contact">Contact</a>
-        <a href=""Courses></a>
+    <img class="footer__logo" src="./assets/FES.svg" alt="">
+    <div class="footer__links">
+        <a class="footer__link" href="#about">About</a>
+        <a class="footer__link" href="#discord">Discord</a>
+        <a class="footer__link" href="#contact">Contact</a>
+        <a class="footer__link" href=""Courses></a>
     </div>
     <p> Copyright Frontend Simplified</p>
 </footer>
